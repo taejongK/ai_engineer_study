@@ -1,3 +1,3 @@
-.omc/
-.claude/settings.local.json
+/.migration-backup/
+/.codex/config.toml
 .DS_Store
